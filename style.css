@@ -16,3 +16,13 @@ a { color: #145d85; }
 footer { background: #123b59; color: white; padding: 20px; text-align: center; }
 footer a { color: white; }
 @media (max-width: 650px) { nav { flex-wrap: wrap; } nav a { flex-basis: 50%; } .columns { flex-direction: column; } main { padding: 16px; } }
+
+.page-image { display:block; width:100%; max-height:160px; object-fit:cover; margin:12px 0; }
+table { width:100%; border-collapse:collapse; margin:16px 0; }
+th, td { padding:10px; border:1px solid #c5dce7; text-align:left; }
+th { background:#123b59; color:white; }
+video { max-width:100%; display:block; }
+form { max-width:600px; }
+label { display:block; font-weight:bold; margin-top:12px; }
+input, select, textarea { display:block; width:100%; padding:10px; border:1px solid #7899ab; font:inherit; }
+button { margin-top:16px; padding:10px 24px; background:#123b59; color:white; border:0; cursor:pointer; font:inherit; }

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact and sample feedback form for Apollo’s Swim.">
+  <meta name="keywords" content="swimming, freestyle, fitness, contact">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JE6VBXBV5B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-JE6VBXBV5B");
+  </script>
+  <title>Apollo's Swim | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrapper">
+    <header><h1>Apollo's Swim</h1>
+      <p>Training &bull; Technique &bull; Wellness</p></header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="training.html">Training</a>
+      <a href="technique.html">Technique</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+    <main>
+      <h2>Contact Apollo's Swim</h2><img class="page-image" src="pool.svg" alt="Illustration of pool lanes">
+      <p>Have a suggestion for a workout or a question about the website? Use the sample feedback form below. This is a class project and the form does not send or store information.</p>
+      <form action="#" method="post" onsubmit="event.preventDefault(); document.getElementById('confirmation').textContent='Thank you for trying the sample form. No information was sent.';">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="level">Swimming experience</label>
+      <select id="level" name="level">
+      <option>Beginner</option>
+      <option>Intermediate</option>
+      <option>Advanced</option>
+      </select>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required>
+      </textarea>
+      <button type="submit">Submit</button>
+      </form>
+      <p id="confirmation" role="status">
+      </p>
+      <p>Email: <a href="mailto:arflor22@asu.edu">arflor22@asu.edu</a>
+      </p>
+      <p>Google Analytics is used to measure website visits. Please do not enter sensitive information into this demonstration form.</p>
+      </main>
+    <footer><a href="contact.html">Contact</a> &nbsp; | &nbsp; Social media: coming soon &nbsp; | &nbsp; &copy; Apollo's Swim</footer>
+  </div>
+</body>
+</html>
